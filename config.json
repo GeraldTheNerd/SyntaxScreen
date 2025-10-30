@@ -1,0 +1,44 @@
+{
+    "last_url": "https://www.youtube.com/shorts",
+    "last_device": "iPhone 15 Pro (393x852)",
+    "dark_mode": false,
+    "devices": {
+        "Resizable": null,
+        "iPhone SE (375x667)": [
+            375,
+            667
+        ],
+        "iPhone 15 Pro (393x852)": [
+            393,
+            852
+        ],
+        "iPhone 14 Pro Max (430x932)": [
+            430,
+            932
+        ],
+        "iPad Air (820x1180)": [
+            820,
+            1180
+        ],
+        "iPad Pro 12.9\" (1024x1366)": [
+            1024,
+            1366
+        ],
+        "Google Pixel 7 (412x915)": [
+            412,
+            915
+        ],
+        "Samsung Galaxy S23 (393x851)": [
+            393,
+            851
+        ],
+        "Samsung Galaxy S20 Ultra (412x915)": [
+            412,
+            915
+        ],
+        "Surface Pro 7 (912x1368)": [
+            912,
+            1368
+        ]
+    }
+}
